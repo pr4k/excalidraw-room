@@ -43,8 +43,7 @@ try {
     transports: ["websocket", "polling"],
     cors: {
       allowedHeaders: ["Content-Type", "Authorization"],
-      origin: process.env.CORS_ORIGIN || "*",
-      credentials: true,
+      origin: "*",
     },
     allowEIO3: true,
   });
